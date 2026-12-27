@@ -44,12 +44,12 @@ A personal repository for collecting lecture notes, laboratory exercises, and as
 
 | Chapter | Topic | Status |
 |---|---|---|
-| CH01 | Introduction to Python | ⚪ |
-| CH02 | Python for Data Processing I | ⚪ |
-| CH03 | Python for Data Processing II | ⚪ |
-| CH04 | Data Collection 01 | ⚪ |
-| CH05 | Data Collection 02 | ⚪ |
-| CH06 | Data Collection 03 | ⚪ |
+| CH01 | Introduction to Python | 🟢 |
+| CH02 | Python for Data Processing I | 🟢 |
+| CH03 | Python for Data Processing II | 🟢 |
+| CH04 | Data Collection 01 | 🟢 |
+| CH05 | Data Collection 02 | 🟢 |
+| CH06 | Data Collection 03 | 🟢 |
 | CH08 | Data Collection 04 | ⚪ |
 | CH09 | Data Preparation 01 | ⚪ |
 | CH10 | Data Preparation 02 | ⚪ |
@@ -66,12 +66,12 @@ A personal repository for collecting lecture notes, laboratory exercises, and as
 
 | Lab | Topic | Status | Files |
 |---|---|---|---|
-| LAB01 | Introduction to Python | ⚪ | [View](./LAB01/) |
-| LAB02 | Data Analysis with NumPy | ⚪ | [View](./LAB02/) |
-| LAB03 | Introduction to Pandas | ⚪ | [View](./LAB03/) |
-| LAB04 | Visualization and File Formats | ⚪ | [View](./LAB04/) |
-| LAB05 | SQLite and MongoDB | ⚪ | [View](./LAB05/) |
-| LAB06 | Data Ingestion from APIs | ⚪ | [View](./LAB06/) |
+| LAB01 | Introduction to Python | 🟢 | [View](./LAB01/) |
+| LAB02 | Data Analysis with NumPy | 🟢 | [View](./LAB02/) |
+| LAB03 | Introduction to Pandas | 🟢 | [View](./LAB03/) |
+| LAB04 | Visualization and File Formats | 🟢 | [View](./LAB04/) |
+| LAB05 | SQLite and MongoDB | 🟢 | [View](./LAB05/) |
+| LAB06 | Data Ingestion from APIs | 🟢 | [View](./LAB06/) |
 
 ---
 
